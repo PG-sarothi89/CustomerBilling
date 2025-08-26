@@ -73,7 +73,11 @@ void main()
                     customer.acct_type = (customer.payment < customer.oldbalance) ? 'O' : 'D';
                 else
                     customer.acct_type = (customer.oldbalance > 0) ? 'D' : 'C';
+                customer.newbalance = customer.oldbalance - customer.payment;
+                writefile();
             }
+
+            main();
         }
     }
 }
